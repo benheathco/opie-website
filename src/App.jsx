@@ -19,6 +19,7 @@ import PlatformPage from './pages/PlatformPage.jsx';
 import SolutionPage from './pages/SolutionPage.jsx';
 import CustomersPage from './pages/CustomersPage.jsx';
 import CaseStudyPage from './pages/CaseStudyPage.jsx';
+import PrivacyPage from './pages/PrivacyPage.jsx';
 
 function Home() {
   return (
@@ -48,6 +49,7 @@ export default function App() {
       : category === 'customers' && slug ? getCaseStudy(slug) : null;
     const title = routePath === '/' ? 'Compliance operations for regulated teams'
       : routePath === '/customers' ? 'Customer stories'
+      : routePath === '/privacy' ? 'Privacy policy'
       : page?.title || page?.headline || 'Page not found';
     document.title = `${title} | Opie`;
     document.getElementById('main-content')?.focus({ preventScroll: true });
@@ -64,6 +66,7 @@ export default function App() {
           <Route path="/solutions/:slug" element={<SolutionPage />} />
           <Route path="/customers" element={<CustomersPage />} />
           <Route path="/customers/:slug" element={<CaseStudyPage />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>

@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer-links">
           <a href="#">Blog</a>
           <a href="#">Contact</a>
-          <a href="#">Privacy policy</a>
+          <Link to="/privacy">Privacy policy</Link>
           <a href="#">Terms of service</a>
         </div>
         <span className="footer-credit">Designed by Wazowski Studios</span>
