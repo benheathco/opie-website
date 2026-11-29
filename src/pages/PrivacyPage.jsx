@@ -221,6 +221,14 @@ export default function PrivacyPage() {
           Commissioner for Personal Data at <a href="https://www.pcpd.org.hk">pcpd.org.hk</a>.
         </p>
 
+        <h3>United States</h3>
+        <p>
+          We do not sell personal information or share it for cross-context behavioural advertising.
+          This website does not track you across other sites, so it treats browsers the same whether
+          or not they send Do Not Track or Global Privacy Control signals. Depending on your state, you
+          may have the rights described in &ldquo;Your rights&rdquo;. To use them, email <Email />.
+        </p>
+
         <h2>Complaints</h2>
         <p>
           If you are concerned about how we have handled your information, email <Email /> and we will
