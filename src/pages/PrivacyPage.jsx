@@ -11,14 +11,14 @@ export default function PrivacyPage() {
         <div className="customers-hero-inner">
           <span className="eyebrow">Legal</span>
           <h1 className="feature-title">Privacy policy</h1>
-          <p className="feature-sub">Last updated 9 November 2026</p>
+          <p className="feature-sub">Last updated 29 November 2026</p>
         </div>
       </section>
 
       <section className="section legal-body">
         <p>
-          Ben Heath Pty Ltd (&ldquo;Opie&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) provides the Opie
-          compliance operations platform and this website. This policy explains how we handle personal
+          Opie (&ldquo;we&rdquo;, &ldquo;us&rdquo;) provides the Opie compliance operations platform
+          and this website. This policy explains how we handle personal
           information under the Privacy Act 1988 (Cth) and the Australian Privacy Principles.
         </p>
 
@@ -177,7 +177,7 @@ export default function PrivacyPage() {
 
         <h2>Contact us</h2>
         <p>
-          Ben Heath Pty Ltd<br />
+          Opie<br />
           <Email />
         </p>
       </section>
