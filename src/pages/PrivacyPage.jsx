@@ -1,4 +1,4 @@
-const PRIVACY_EMAIL = 'privacy@benheath.com.au';
+const PRIVACY_EMAIL = 'privacy@opie.sh';
 
 function Email() {
   return <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>;
