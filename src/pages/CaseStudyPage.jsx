@@ -23,9 +23,9 @@ function CtaStrip() {
         <h2 className="h2">Tell us your challenge.</h2>
         <p className="sub">We’re here to help.</p>
       </div>
-      <a className="btn-teal" href="#">
-        Book a Demo <span className="chevron">&rsaquo;</span>
-      </a>
+      <Link className="btn-teal" to="/request-invite">
+        Request an Invite <span className="chevron">&rsaquo;</span>
+      </Link>
     </div>
   );
 }

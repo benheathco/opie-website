@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function Hero() {
   return (
     <section className="hero">
@@ -10,9 +12,9 @@ export default function Hero() {
           audit trail, without any guesswork.
         </p>
         <div className="hero-cta">
-          <a className="btn-teal" href="#">
-            Book a Demo <span className="chevron">&rsaquo;</span>
-          </a>
+          <Link className="btn-teal" to="/request-invite">
+            Request an Invite <span className="chevron">&rsaquo;</span>
+          </Link>
         </div>
 
         <div className="hero-window">

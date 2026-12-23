@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Placeholder from './Placeholder.jsx';
 
 export default function CustomAgents() {
@@ -13,9 +14,9 @@ export default function CustomAgents() {
             constraints, and tone. Deploy them alongside Opie's specialist teams or as
             standalone tools for your team.
           </p>
-          <a className="btn-teal" href="#">
-            Book a Demo <span className="chevron">&rsaquo;</span>
-          </a>
+          <Link className="btn-teal" to="/request-invite">
+            Request an Invite <span className="chevron">&rsaquo;</span>
+          </Link>
         </div>
         <div className="agents-media">
           <Placeholder label="agent builder" variant="dark" />

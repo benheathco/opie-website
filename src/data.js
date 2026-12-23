@@ -194,7 +194,7 @@ export const platformPages = [
     cta: {
       h: 'Ready to run AI with company context?',
       t: 'Start with your knowledge, documents and recurring processes. Opie turns them into agent-ready context, policy-driven automation and evidence-backed work.',
-      button: 'Book a Demo',
+      button: 'Request an Invite',
     },
     shot: 'platform overview',
   },
@@ -260,7 +260,7 @@ export const platformPages = [
     cta: {
       h: 'Ready to turn documents into evidence?',
       t: 'Upload a document set, build a review table, and see how Vault turns scattered files into source-backed decisions.',
-      button: 'Book a Demo',
+      button: 'Request an Invite',
     },
     shot: 'vault workspace',
   },
@@ -352,7 +352,7 @@ export const platformPages = [
     cta: {
       h: 'Ready to turn your next process into a playbook?',
       t: 'Define the rules once. Opie runs it across people, agents and systems, with evidence attached to every step.',
-      button: 'Book a Demo',
+      button: 'Request an Invite',
     },
     shot: 'playbook editor',
   },
