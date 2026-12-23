@@ -65,9 +65,9 @@ export default function CustomersPage() {
             <h2 className="h2">Tell us your challenge.</h2>
             <p className="sub">We’ll show you how teams like yours run it in Opie.</p>
           </div>
-          <a className="btn-teal" href="#">
-            Book a Demo <span className="chevron">&rsaquo;</span>
-          </a>
+          <Link className="btn-teal" to="/request-invite">
+            Request an Invite <span className="chevron">&rsaquo;</span>
+          </Link>
         </div>
       </section>
     </>

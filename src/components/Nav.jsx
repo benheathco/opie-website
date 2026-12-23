@@ -106,10 +106,10 @@ export default function Nav() {
           ))}
           <Link className="nav-link" to="/customers" aria-current={location.pathname.startsWith('/customers') ? 'page' : undefined}>Customers</Link>
           <a className="nav-link" href="#">Blog</a>
-          <a className="nav-link" href="#">Contact</a>
-          <a className="btn-teal sm" href="#">
-            Book a Demo <span className="chevron">&rsaquo;</span>
-          </a>
+          <Link className="nav-link" to="/request-invite" aria-current={location.pathname === '/request-invite' || location.pathname === '/waitlist' ? 'page' : undefined}>Contact</Link>
+          <Link className="btn-teal sm" to="/request-invite">
+            Request an Invite <span className="chevron">&rsaquo;</span>
+          </Link>
         </div>
       </nav>
     </header>

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Placeholder from './Placeholder.jsx';
 
 export default function FeaturePage({
@@ -32,9 +33,9 @@ export default function FeaturePage({
               {description}
             </p>
             <div className="feature-actions">
-              <a className="btn-teal" href="#">
-                Book a Demo <span className="chevron">&rsaquo;</span>
-              </a>
+              <Link className="btn-teal" to="/request-invite">
+                Request an Invite <span className="chevron">&rsaquo;</span>
+              </Link>
               <span className="feature-proof">Source-backed AI, approvals and evidence by default.</span>
             </div>
           </div>
@@ -181,9 +182,9 @@ export default function FeaturePage({
             <div className="overview-cta">
               <h2>{cta.h}</h2>
               <p>{cta.t}</p>
-              <a className="btn-teal" href="#">
+              <Link className="btn-teal" to="/request-invite">
                 {cta.button} <span className="chevron">&rsaquo;</span>
-              </a>
+              </Link>
             </div>
           )}
         </section>

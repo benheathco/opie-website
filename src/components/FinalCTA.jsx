@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function FinalCTA() {
   return (
     <section className="dark">
@@ -9,9 +11,9 @@ export default function FinalCTA() {
           culture.
         </p>
         <div style={{ marginTop: 30 }}>
-          <a className="btn-teal" href="#">
-            Book a Demo <span className="chevron">&rsaquo;</span>
-          </a>
+          <Link className="btn-teal" to="/request-invite">
+            Request an Invite <span className="chevron">&rsaquo;</span>
+          </Link>
         </div>
         <div className="cta-window">
           <img src="/assets/home/product-workspace.png" alt="Opie product workspace" className="cta-shot" />

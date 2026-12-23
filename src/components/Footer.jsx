@@ -8,7 +8,7 @@ export default function Footer() {
         <Link to="/" aria-label="Opie home"><Logo light /></Link>
         <div className="footer-links">
           <a href="#">Blog</a>
-          <a href="#">Contact</a>
+          <Link to="/request-invite">Request an Invite</Link>
           <Link to="/privacy">Privacy policy</Link>
           <a href="#">Terms of service</a>
         </div>
